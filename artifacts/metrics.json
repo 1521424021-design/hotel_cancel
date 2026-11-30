@@ -1,0 +1,123 @@
+{
+  "test": {
+    "Baseline (mayoritas)": {
+      "accuracy": 0.7247506591768886,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.2752493408231113,
+      "tn": 12644,
+      "fp": 0,
+      "fn": 4802,
+      "tp": 0
+    },
+    "Random Forest": {
+      "accuracy": 0.8358936145821392,
+      "precision": 0.7396786155747836,
+      "recall": 0.6230737192836319,
+      "f1": 0.6763874759805584,
+      "roc_auc": 0.8979995845609515,
+      "pr_auc": 0.7741094229149504,
+      "tn": 11591,
+      "fp": 1053,
+      "fn": 1810,
+      "tp": 2992
+    },
+    "XGBoost": {
+      "accuracy": 0.8399633153731514,
+      "precision": 0.7439320388349514,
+      "recall": 0.6382757184506456,
+      "f1": 0.6870656803407308,
+      "roc_auc": 0.9039179769422765,
+      "pr_auc": 0.7864913339181382,
+      "tn": 11589,
+      "fp": 1055,
+      "fn": 1737,
+      "tp": 3065
+    }
+  },
+  "cv": {
+    "Random Forest": {
+      "accuracy": {
+        "mean": 0.8327075741971518,
+        "std": 0.0029630794820879928
+      },
+      "f1": {
+        "mean": 0.6665004922824167,
+        "std": 0.006707886676529517
+      },
+      "roc_auc": {
+        "mean": 0.8928488302914138,
+        "std": 0.003049516661910738
+      }
+    },
+    "XGBoost": {
+      "accuracy": {
+        "mean": 0.837364946994693,
+        "std": 0.0029272139494158243
+      },
+      "f1": {
+        "mean": 0.6796636786132537,
+        "std": 0.006114370717827476
+      },
+      "roc_auc": {
+        "mean": 0.898824726459933,
+        "std": 0.002711394439709454
+      }
+    }
+  },
+  "mcnemar": {
+    "a_only_correct": 334,
+    "b_only_correct": 405,
+    "p_value": 0.009976821560549416
+  },
+  "best_params": {
+    "rf": {
+      "n_estimators": 300,
+      "min_samples_leaf": 4,
+      "max_features": 0.3,
+      "max_depth": 35
+    },
+    "xgb": {
+      "subsample": 0.7,
+      "n_estimators": 500,
+      "min_child_weight": 1,
+      "max_depth": 10,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.6
+    }
+  },
+  "tuned": true,
+  "cv_folds": 5,
+  "features": [
+    "hotel",
+    "arrival_date_month",
+    "meal",
+    "country",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type",
+    "lead_time",
+    "arrival_date_week_number",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "booking_changes",
+    "days_in_waiting_list",
+    "adr",
+    "required_car_parking_spaces",
+    "total_of_special_requests",
+    "total_nights",
+    "total_guests",
+    "is_family",
+    "has_agent"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "rows_raw": 119390,
+  "cols_raw": 32,
+  "missing_before": {
+    "children": 4,
+    "country": 488,
+    "agent": 16340,
+    "company": 112593
+  },
+  "duplicates_removed": 31994,
+  "company_missing_pct": 93.98,
+  "agent_missing_pct": 13.95,
+  "zero_guest_removed": 166,
+  "invalid_adr_removed": 2,
+  "rows_clean": 87228,
+  "cancel_rate_pct": 27.52,
+  "n_canceled": 24008,
+  "n_not_canceled": 63220,
+  "n_train": 69782,
+  "n_test": 17446,
+  "cancel_rate_train": 27.52,
+  "cancel_rate_test": 27.52
+}
